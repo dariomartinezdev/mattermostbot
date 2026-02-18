@@ -20,7 +20,7 @@ Bot para Mattermost que permite resetear contraseñas de usuarios mediante auten
 
 ```bash
 # 1. Clonar el repositorio
-git clone <url-del-repo>
+git clone https://github.com/dariomartinezdev/mattermostbot
 cd botmattermost
 
 # 2. Crear entorno virtual
