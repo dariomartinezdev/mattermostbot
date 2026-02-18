@@ -1,0 +1,20 @@
+# Variables de entorno (¡NUNCA subir al repo!)
+.env
+.env.*
+!.env.example
+
+# Entorno virtual Python
+env/
+env1/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
